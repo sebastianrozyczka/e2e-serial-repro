@@ -31,4 +31,4 @@ cat .e2e/results/b-checkout-login-*/trace.md .e2e/results/b-cart-confirm-*/trace
 
 `checkout › login` never failed, and its page shows `PAYMENT failed`, which is `payment`'s error. `address` and `shipping` show the same. `cart › confirm` never failed, and its page shows `PAY failed` with "Look at: `tests/b.e2e.ts:18`", the line of `pay`.
 
-Checked with e2e 0.26.1 and Node 26.
+Checked with e2e 0.26.1 from npm and with e2e `main` at [`03bcf3e`](https://github.com/e2e-inc/e2e/commit/03bcf3e96905bae9d52a4e919adde6c7e62b1d88), on Node 26. The config works on both: 0.26 asks every engine for `spiVersion`, and `main` refuses it.
