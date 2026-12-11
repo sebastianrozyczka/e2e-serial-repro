@@ -1,0 +1,11 @@
+{
+  "name": "e2e-serial-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "e2e run --workers 1"
+  },
+  "devDependencies": {
+    "e2e": "0.26.1"
+  }
+}
